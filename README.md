@@ -28,7 +28,7 @@ Dark background, left sidebar (Home, Search, Your Library), main content with pl
 1. **Spotify app (free):** go to developer.spotify.com/dashboard, create an app, copy its Client ID, and add this page's URL as a Redirect URI.
 2. **Open `player.html`** in a browser.
 3. **Connect / Settings → paste your Client ID → Connect with Spotify** and sign in. Or paste a short-lived access token from the Spotify Web API Console for testing.
-4. **Open Spotify on your phone first** (for Joel: Galaxy A17 5G, SM-A176B) so there is an active device, then pick it in the device picker.
+4. **Open Spotify on your phone first** so there is an active device, then pick it in the device picker.
 5. Browse Home, Search (all types), or Your Library (filter by Playlists / Tracks / Albums / Artists / Podcasts / Episodes / Audiobooks / Shows), and press Play.
 
 Until you connect, the player shows a clearly labelled snapshot of Joel's real Spotify library from 10 Dec 2026 (account Moelzy101) — Late Night House, DJ, Melodic Techno 2026 TOP 30, Headroom Selects, ADHD Dopamine House Music, Moelzy101, Liked Songs, Your Episodes, 3 saved albums, 6 top artists, The Human Experience Podcast. Live data replaces the snapshot on connect.

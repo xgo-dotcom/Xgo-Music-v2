@@ -281,7 +281,7 @@ function showView(v){
     +'<div class="topbar"><input id="clientInput" placeholder="Spotify Client ID" value="'+esc(clientId)+'"><button class="btn" onclick="saveClient()">Save Client ID</button></div>'
     +'<h2>2. Connect</h2><p class="sub">Status: '+(token?"<b>Connected</b>":"Not connected")+'</p><div class="topbar"><button class="btn green" onclick="connectSpotify()">Connect with Spotify</button><button class="btn ghost" onclick="disconnectSpotify()">Disconnect</button></div>'
     +'<h2>Or paste an access token</h2><p class="sub">For testing only — get a token from the Spotify Web API Console. Tokens expire after about an hour.</p><div class="topbar"><input id="tokenInput" placeholder="Paste Spotify access token" value="'+esc(token)+'"><button class="btn" onclick="saveToken()">Save token &amp; load library</button></div>'
-    +'<h2>Devices</h2><p class="sub">Playback goes to your active Spotify device. Open Spotify on your phone (for Joel: Galaxy A17 5G, SM-A176B) first, then pick a device below.</p><div id="deviceList"></div><button class="btn ghost" onclick="loadDevices()">Refresh devices</button>'
+    +'<h2>Devices</h2><p class="sub">Playback goes to your active Spotify device. Open Spotify on your phone first, then pick a device below.</p><div id="deviceList"></div><button class="btn ghost" onclick="loadDevices()">Refresh devices</button>'
     +'<h2>About</h2><p class="sub">Xgo Music v2 v1.0.0 — US$19 one-off. Xgo is not Spotify, and is not affiliated with or endorsed by Spotify. Spotify is a trademark of Spotify AB. Music, podcasts, episodes and audiobooks are Spotify\'s catalogue, played via Spotify.</p>';
     loadDevices();
   }
